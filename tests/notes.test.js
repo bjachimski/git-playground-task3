@@ -39,6 +39,7 @@ test("count prints the number of notes", (t) => {
 
   const run = (...args) =>
     execFileSync(process.execPath, [path.join(dir, "notes.js"), ...args], {
+      cwd: dir,
       encoding: "utf8",
     }).trim();
 
