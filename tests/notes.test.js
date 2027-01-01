@@ -42,8 +42,8 @@ test("count prints the number of notes", (t) => {
       encoding: "utf8",
     }).trim();
 
-  assert.strictEqual(run("count"), "0");
+  assert.strictEqual(run("count"), "You have 0 notes.");
   run("add", "buy milk");
   run("add", "call the bank");
-  assert.strictEqual(run("count"), "2");
+  assert.strictEqual(run("count"), "You have 2 notes.");
 });
